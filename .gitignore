@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.vscode/
+.idea/
+
+reports/figures/
+reports/eda_report/
+
+*.ipynb_checkpoints
+
+.env
+
+.DS_Store
